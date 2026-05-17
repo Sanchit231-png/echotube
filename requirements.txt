@@ -1,0 +1,17 @@
+# Core
+openai-whisper
+torch
+transformers
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
+gtts
+pyttsx3
+streamlit
+yt-dlp
+
+# Supporting
+numpy
+pandas
+pathlib
